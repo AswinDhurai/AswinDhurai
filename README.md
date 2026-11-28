@@ -1,19 +1,27 @@
-### Hey, I'm Aswin 👋
+<div align="center">
+  <img src="./assets/banner.png" alt="Aswin Dhurai — Frontend Engineer" width="100%" />
+</div>
 
-> *I care about deterministic state, responsive UIs, and turning dense data into interfaces that people can actually read (- . -)*
+<br />
 
-I'm an independent Frontend Engineer based in Bengaluru, focused on building reactive web applications, conversational AI / LLM interfaces, and interactive data visualization tools.
+### Aswin Dhurai · Frontend Engineer
 
----
+> *"I care about deterministic state, responsive UIs, and turning dense data into interfaces that people can actually read (- . -)"*
 
-### What I Work With
-
-- **Frontend & Reactivity:** Vue 3 (Composition API), Nuxt, TypeScript, JavaScript (ESNext), Pinia
-- **UI & Visualization:** ECharts, Reveal.js, Slidev, Shadcn, HTML5 Canvas, CSS3
-- **Backend & Data:** Node.js, MySQL, REST & Streaming APIs
-- **Testing & Tooling:** Vitest, Playwright, Storybook, Git
+Independent Frontend Developer based in **Bengaluru, India**, building reactive web applications, streaming AI/LLM chat interfaces, and high-density data visualization tools.
 
 ---
+
+### How I Think About Frontend
+
+```ts
+const interfaceSpec = {
+  state: 'deterministic & explicitly typed',
+  rendering: 'zero-jank under heavy data & token streams',
+  ux: 'scannable hierarchy over visual noise',
+  testing: 'component contracts verified with Vitest & Playwright',
+} as const
+```
 
 ### Featured Work
 
